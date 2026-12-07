@@ -16,6 +16,13 @@
       "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/155604__AI%20%26%20ETHICS__2026.pdf"
     },
     {
+      "id": "102401-2026",
+      "code": "102401",
+      "subject": "Applied Thermodynamics",
+      "year": 2026,
+      "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/102401__Applied%20Thermodynamics__2026.pdf"
+    },
+    {
       "id": "100209-2026",
       "code": "100209",
       "subject": "Basic Electronics",
