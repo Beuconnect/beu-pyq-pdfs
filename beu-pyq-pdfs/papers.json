@@ -492,6 +492,13 @@
       "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/100215__Engineering%20Chemistry__2025.pdf"
     },
     {
+      "id": "101604-2025",
+      "code": "101604",
+      "subject": "Engineering Economics, Estimation & Costing",
+      "year": 2025,
+      "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101604__Engineering%20Economics%2C%20Estimation%20%26%20Costing__2025.pdf"
+    },
+    {
       "id": "101403-2025",
       "code": "101403",
       "subject": "ENGINEERING GEOLOGY",
@@ -574,6 +581,13 @@
       "subject": "Hydraulic Engineering",
       "year": 2025,
       "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101504__Hydraulic%20Engineering__2025.pdf"
+    },
+    {
+      "id": "101505-2025",
+      "code": "101505",
+      "subject": "Hydrology and Water Resources Engineering",
+      "year": 2025,
+      "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101505__Hydrology%20and%20Water%20Resources%20Engineering__2025.pdf"
     },
     {
       "id": "153603-2025",
@@ -891,6 +905,13 @@
       "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/100103S__Engineering%20Chemistry__2024.pdf"
     },
     {
+      "id": "101604-2024",
+      "code": "101604",
+      "subject": "Engineering Economics, Estimation & Costing",
+      "year": 2024,
+      "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101604__Engineering%20Economics%2C%20Estimation%20%26%20Costing__2024.pdf"
+    },
+    {
       "id": "101403-2024",
       "code": "101403",
       "subject": "ENGINEERING GEOLOGY",
@@ -987,6 +1008,13 @@
       "subject": "Hydraulic Engineering",
       "year": 2024,
       "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101504__Hydraulic%20Engineering__2024.pdf"
+    },
+    {
+      "id": "101505-2024",
+      "code": "101505",
+      "subject": "Hydrology & Water Resources Engineering",
+      "year": 2024,
+      "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101505__Hydrology%20%26%20Water%20Resources%20Engineering__2024.pdf"
     },
     {
       "id": "100113-2024",
@@ -1218,6 +1246,13 @@
       "subject": "Electromagnetic Theory",
       "year": 2023,
       "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/104404__Electromagnetic%20Theory__2023.pdf"
+    },
+    {
+      "id": "101604-2023",
+      "code": "101604",
+      "subject": "Engineering Economics, Estimation & Costing",
+      "year": 2023,
+      "pdfUrl": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/101604__Engineering%20Economics%2C%20Estimation%20%26%20Costing__2023.pdf"
     },
     {
       "id": "105102-2023",
